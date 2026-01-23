@@ -21,11 +21,11 @@ Os dados estão divididos em 4000 imagens para treino e validação, e 500 image
 
 Neste trabalho, deverão ser realizadas as seguintes tarefas:
 
-a) Classificação Multiclasse $\rightarrow$ Desenvolver e treinar uma rede neuronal que seja capaz de prever o tipo principal de um Pokémon a partir de uma imagem fornecida.
+a) Classificação Multiclasse $\rightarrow$ Desenvolver e treinar uma rede neuronal que seja capaz de prever o tipo principal de um Pokémon a partir de uma imagem fornecida. Utilize um otimizador Adam ou SGD com taxa de aprendizagem de $10^{-3}$. Tente obter uma taxa de precisão final acima dos 95%.
 
-b) Classificação Multirrótulo $\rightarrow$ Desenvolver e treinar uma rede neuronal que seja capaz de prever os tipos associados a um Pokémon a partir de uma imagem fornecida.
+b) Classificação Multirrótulo $\rightarrow$ Desenvolver e treinar uma rede neuronal que seja capaz de prever os tipos associados a um Pokémon a partir de uma imagem fornecida. Utilize BinaryCrossentropy como função de perda, com ponderação para lidar com classes desequilibradas. Tente obter uma taxa de precisão final acima dos 95%.
 
-c) Segmentação Semântica $\rightarrow$ Desenvolver e treinar uma rede neuronal que seja capaz de gerar uma máscara que indique os píxeis correspondentes ao Pokémon numa imagem fornecida.
+c) Segmentação Semântica $\rightarrow$ Desenvolver e treinar uma rede neuronal que seja capaz de gerar uma máscara que indique os píxeis correspondentes ao Pokémon numa imagem fornecida. Utilize a *Mean Intersection over Union* e *Pixel Accuracy* como métricas de avaliação.
 
 
 Adicionalmente, há uma tarefa opcional (correspondente a 10% da nota final), que consiste em utilizar redes profundas pré-treinadas no ImageNet como extratores de características para as duas tarefas de classificação. Nesta tarefa opcional, deverá descarregar e adaptar redes disponíveis no módulo pytorch e discutir o efeito de utilizar estas redes pré-treinadas nas camadas convolucionais, em comparação com o treino das suas próprias redes utilizando este conjunto de dados.
@@ -55,7 +55,7 @@ Este trabalho prático é destinado a grupos de 2 estudantes. Todos os estudante
 * dataset/ → Esta é uma pasta com os dados de imagem e informações de rótulos. Não renomeie nem mova esta pasta. Estes ficheiros serão esperados nesta localização durante o teste do seu código.
 
 ### Submissão
-* O prazo para submissão do trabalho é 09 de Janeiro de 2026 às 23:59.
+* O prazo para submissão do trabalho é 29 de Janeiro de 2026 às 23:59.
 * A submissão deve ser feita via github classroom **e** moodle.
     - Github classroom: fazer commit da versão final.
     - Moodle: submeter os ficheiros em um .zip
@@ -72,8 +72,3 @@ A sua submissão deverá incluir, obrigatoriamente os arquivos:
 
 Não inclua o conjunto de dados. Tente manter o arquivo compacto (<15MB).
 
-## Opção
-
-Para os alunos que desejarem, podem propor outros temas. Requisitos:
-- Apresentar questões equivalentes às encontradas no report.md
-- Apresentação e defesa.
